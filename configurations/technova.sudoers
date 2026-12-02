@@ -1,0 +1,2 @@
+# Reconstructed lab example; validate with visudo before use.
+%tn_operations ALL=(root) /usr/bin/id -u

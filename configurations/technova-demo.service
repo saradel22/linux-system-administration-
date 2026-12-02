@@ -1,0 +1,10 @@
+# Reconstructed lab example; ExecReload is a demonstration-only no-op.
+[Unit]
+Description=TechNova Demo Service
+
+[Service]
+ExecStart=/usr/bin/sleep infinity
+ExecReload=/usr/bin/true
+
+[Install]
+WantedBy=multi-user.target
